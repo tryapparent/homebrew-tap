@@ -1,8 +1,8 @@
 cask "apparent" do
-  version "0.22.21"
-  sha256 "7c95ceb02b5cf6d5c58fee038763d2b5c0d28a751ab362a8113867b30d961ba9"
+  version "0.22.22"
+  sha256 "25081b95532918652ce33ffeeee6b6193bea6b44a0f57994129dd7ff9aae62c8"
 
-  url "https://github.com/tryapparent/apparent/releases/download/v0.22.21/Apparent-Preview-#{version}-arm64.dmg",
+  url "https://github.com/tryapparent/apparent/releases/download/v0.22.22/Apparent-Preview-#{version}-arm64.dmg",
       verified: "github.com/tryapparent/apparent/"
   name "Apparent Preview"
   desc "Record your screen, voice, and annotations for coding agents"
